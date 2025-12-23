@@ -101,5 +101,3 @@ synopsizer gemini/
 - Add dark/light theme toggle.
 
 ---
-
-Would you like me to also create a **quick-start demo GIF or screenshot instructions** for the README so users can visually see how Synopsizer 3000 looks when running? That would make the project feel more polished and accessible.
